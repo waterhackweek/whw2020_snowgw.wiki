@@ -10,10 +10,13 @@ This is the process for creating a conda environment to run the pydrograph packa
 - contextily
 
 3. Save the edited requirements.yml file and enter:
+
 `conda env create -f requirements.yml`
 
 4. To activate the environment:
+
 `conda activate pydrograph`
 
 5. Install to site_packages folder 
+
 `python setup.py install`
